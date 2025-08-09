@@ -1,0 +1,20 @@
+[project]
+name = "multiagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12.7"
+dependencies = [
+    "chromadb>=1.0.16",
+    "dotenv>=0.9.9",
+    "esprima>=4.0.1",
+    "ipython>=9.4.0",
+    "langchain>=0.3.27",
+    "langchain-chroma>=0.2.5",
+    "langchain-community>=0.3.27",
+    "langchain-groq>=0.3.7",
+    "langgraph>=0.6.4",
+    "tree-sitter>=0.25.1",
+    "tree-sitter-languages>=1.10.2",
+    "typing>=3.10.0.0",
+]
