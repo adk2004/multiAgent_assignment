@@ -2,11 +2,10 @@ langgraph
 langchain
 ipython
 langchain_community
-dotenv
+python-dotenv
 typing
 chromadb
 langchain_chroma
 langchain_groq
-esprima
-tree_sitter
-tree_sitter_languages
+
+langchain_openai
